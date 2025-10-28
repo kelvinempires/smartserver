@@ -1,0 +1,21 @@
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.team-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.team-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+.team-card h3, .team-card h4, .team-card p {
+  margin: 8px 0;
+}

@@ -1,0 +1,17 @@
+body {
+  padding: 40px;
+  text-align: center;
+}
+h1 {
+  background-color: rgba(0, 0, 0, 0.493);
+  text-transform: capitalize;
+  font-size: xx-large;
+  font-weight: 900;
+}
+h2 {
+  background-color: rgba(0, 0, 255, 0.461);
+  text-transform: capitalize;
+  font-size: x-large;
+  width: 50px;
+  margin: 10px 50px 10px 580px;
+}
